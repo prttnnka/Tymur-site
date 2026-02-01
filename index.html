@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тимур 💙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #222;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      font-weight: 500;
+    }
+
+    p {
+      font-size: 1.1em;
+      max-width: 600px;
+      margin: 15px auto;
+      line-height: 1.5;
+    }
+
+    img {
+      display: block;
+      width: 90%;
+      max-width: 300px;
+      margin: 25px auto;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 14px 28px;
+      font-size: 1em;
+      border: none;
+      border-radius: 25px;
+      background: #222;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #444;
+    }
+
+    #timer {
+      margin-top: 25px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Тимур 💙</h1>
+
+<p>
+Этот сайт сделан специально для тебя.  
+Просто потому что ты важный, любимый и очень мой.
+</p>
+
+<img src="./photo1.jpg" alt="Фото Тимура">
+
+<h2>Немного о тебе 💙</h2>
+
+<p>
+Ты самый важный для меня человек.  
+С тобой не страшно гулять ни по тёмных улицах, ни в незнакомом городе.  
+Ты надёжный, сильный, но в душе добрый и ранимый.  
+Я люблю тебя. С днём рождения 💋
+</p>
+
+<img src="./now.jpg" alt="Сейчас">
+
+<p id="timer"></p>
+
+<img src="./colage.jpg" alt="Коллаж">
+
+<button onclick="surprise()">Нажми сюда 💌</button>
+
+<!-- Кнопка для включения музыки -->
+<button onclick="document.getElementById('song').play()">Включить музыку 💿</button>
+<audio id="song" loop>
+  <source src="./song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+  // Таймер дней вместе
+  const startDate = new Date("2023-05-27");
+  setInterval(() => {
+    const now = new Date();
+    const days = Math.floor((now - startDate) / (1000 * 60 * 60 * 24));
+    document.getElementById("timer").innerText =
+      "Мы вместе уже " + days + " дней 💞";
+  }, 1000);
+
+  // Конфетти и alert
+  function surprise() {
+    alert("Я тебя люблю ❤️");
+    confetti();
+  }
+</script>
+
+</body>
+</html>
